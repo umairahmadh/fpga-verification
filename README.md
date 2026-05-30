@@ -1,6 +1,6 @@
 # 06 · Verification
 
-**Part of [FPGA Journey](https://github.com/YOUR_USERNAME/fpga-journey)**
+**Part of [FPGA Journey](https://github.com/umairahmadh/fpga-journey)**
 
 > A living reference and cookbook for FPGA verification — the skill that separates engineers from hobbyists.
 
@@ -132,4 +132,4 @@ cd cocotb/basics && make
 
 ---
 
-**← See also:** [03 · Peripherals](https://github.com/YOUR_USERNAME/fpga-03-peripherals) · [04 · RISC-V CPU](https://github.com/YOUR_USERNAME/fpga-04-riscv-cpu) · [05 · SoC](https://github.com/YOUR_USERNAME/fpga-05-soc)
+**← See also:** [03 · Peripherals](https://github.com/umairahmadh/fpga-03-peripherals) · [04 · RISC-V CPU](https://github.com/umairahmadh/fpga-04-riscv-cpu) · [05 · SoC](https://github.com/umairahmadh/fpga-05-soc)
